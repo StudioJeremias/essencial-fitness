@@ -209,3 +209,4 @@ a.faixa__v:hover{color:var(--roxo)}
  .js .par__fig .onda{transform:translate(-60px,118px)!important}
  .js .mapa iframe{clip-path:none!important}
 }
+@media(max-width:700px){.tubo__h{font-size:.75rem}}
